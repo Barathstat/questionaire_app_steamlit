@@ -117,9 +117,3 @@ Paths can be overridden without editing `app.py`:
 - [Altair](https://altair-viz.github.io/) — bar charts
 - [openpyxl](https://openpyxl.readthedocs.io/) / [XlsxWriter](https://xlsxwriter.readthedocs.io/) — Excel read/write
 - [PyYAML](https://pyyaml.org/) — config parsing
-
-  # Collected responses
-  data/responses/
-  ```
-
-- Do **not** commit real participant data — keep only synthetic/sample data in the repo.
