@@ -1,0 +1,11 @@
+## Prompt for Questionnaire - Streamlit app
+
+1. I have a participant data where it has unique id, group (A,B,C) questions associated for all the three groups as wide format data, 20 questions for group-A, 25-questions for group-B, 35-questions for Group-C, all the questions values are scale b/w 0-10.
+
+2. I want a System where a particular group member enters their id, they can review their particular group questions and may or may not change the values of it.
+
+3. Example - if my id is 1_01 and my group is A, i should be able to see all the A group questions, if i select the particular question, it should show my previous response of that question along with, A Bar graph of that question as a group A as categorised (1-3, 4-6, 7-10), so i may know as a group which score is higher, then i may decide should i change my response of that particular question.
+
+4. My group questions should show in ascending order as a little boxes, i can select any question and review, but if i change any question value, that question colour should change so that, i know that question response i changed, i can be able to select any question from my group, My previous response of that question and as a whole the frequency Distribution of that question i should see.
+
+5. if a participant change any of their question response, in the back end it should get changed, also should create a new variable "response changed" (yes/no), in the data it should get saved so that we know that particular response have changed, also i should able to download the data as excel.
