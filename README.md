@@ -1,6 +1,6 @@
 # Questionnaire Review App (Streamlit)
 
-A lightweight **Streamlit** web app for running a **Delphi-process questionnaire review**. Participants log in with their email, review the questions assigned to their group, see how the whole group responded (as a bar chart), optionally revise their own answers, and submit. Completed responses are saved back to a single Excel workbook.
+A lightweight **Streamlit** web app for running a **A Project-process questionnaire review**. Participants log in with their email, review the questions assigned to their group, see how the whole group responded (as a bar chart), optionally revise their own answers, and submit. Completed responses are saved back to a single Excel workbook.
 
 Built for a multi-round Delphi survey where items are retained or rephrased between rounds and participants are asked whether they want to keep or change their earlier response.
 
