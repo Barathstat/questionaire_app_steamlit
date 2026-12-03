@@ -118,21 +118,6 @@ Paths can be overridden without editing `app.py`:
 - [openpyxl](https://openpyxl.readthedocs.io/) / [XlsxWriter](https://xlsxwriter.readthedocs.io/) — Excel read/write
 - [PyYAML](https://pyyaml.org/) — config parsing
 
----
-
-## Notes & recommendations
-
-- Add `data/responses/` output files and temporary Excel lock files (`~$*.xlsx`) to `.gitignore` so submissions and lock files aren't committed. A suggested `.gitignore`:
-
-  ```gitignore
-  # Python
-  __pycache__/
-  .venv/
-  *.pyc
-
-  # Excel lock files
-  ~$*.xlsx
-
   # Collected responses
   data/responses/
   ```
